@@ -18,3 +18,5 @@ app.UseHttpsRedirection();
 
 
 app.Run();
+
+// I did the authentication in the cinema challenge exercise
