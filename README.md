@@ -1,3 +1,6 @@
+# Link to repo with JWT implementation:
+[Cinema Challenge](https://github.com/hansjhaland/csharp-api-cinema-challenge?tab=readme-ov-file)
+
 # C# Authentication HTTP Requests
 
 ## Create a complete webapi using Jwt Authentication
