@@ -6,7 +6,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
-
+// JWT done in cinemachallange
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
