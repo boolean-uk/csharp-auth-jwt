@@ -1,5 +1,7 @@
 # C# Authentication HTTP Requests
 
+Link to cinema challenge with security: https://github.com/Patrycioss/csharp-api-cinema-challenge 
+
 ## Create a complete webapi using Jwt Authentication
 
 ## Learning Objectives
